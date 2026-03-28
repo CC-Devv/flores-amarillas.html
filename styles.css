@@ -1,0 +1,25 @@
+.boton {
+    padding: 20px;
+    background-color: rgb(255, 233, 33);
+    border-radius: 4px;
+    border-color: rgb(248, 223, 0);
+    font-family: "Datatype", monospace;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+
+.div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+.fuente {
+  font-family: "Quantico", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
